@@ -26,4 +26,12 @@ spec:
         image: wordpress:6.2-apache
         ports:
         - containerPort: 80
+        resources:
+          requests:
+            memory: "750Mi"
+            cpu: "500m"
+          limits:
+            memory: "1000Mi"
+            cpu: "500m"
+
 EOF
